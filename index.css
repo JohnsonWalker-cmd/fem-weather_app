@@ -1,3 +1,9 @@
+:root {
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-sm: 8px;
+}
+
 @layer global {
 
 
@@ -147,13 +153,13 @@ select {
   color: var(--color-text-light);
   border: 0;
   font-size: var(--font-size-dropdown);
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
 }
 
 .block {
   background-color: var(--color-panel-bg-dark);
   border: 1px solid var(--color-panel-border);
-  border-radius: 12px;
+  border-radius: var(--radius-md);
 }
 }
 
@@ -222,7 +228,7 @@ select {
       font-size: var(--font-size-search);
       padding: 16px 20px 16px 60px;
       color: var(--color-text-med-light);
-      border-radius: 12px;
+      border-radius: var(--radius-md);
 
       &:focus {
         outline: 2px solid var(--color-text-med-light);
@@ -231,7 +237,7 @@ select {
 
     .hero__button {
       background-color: var(--c-blue-500);
-      border-radius: 12px;
+      border-radius: var(--radius-md);
       font-size: var(--font-size-search);
       color: var(--color-text-light);
       padding: 16px 24px;
@@ -258,7 +264,7 @@ select {
       background-color: var(--c-blue-700);
       background-size: cover;
       background-position: center bottom;
-      border-radius: 20px;
+      border-radius: var(--radius-lg);
       overflow: clip;
 
       @media (width >=calc(700 / 16 * 1rem)) {
@@ -386,7 +392,7 @@ select {
 
     .hourly__content {
       background-color: var(--color-panel-bg-dark);
-      border-radius: 20px;
+      border-radius: var(--radius-lg);
       padding: 20px 16px;
       max-height: 60vh;
       overflow-y: scroll;
@@ -432,7 +438,7 @@ select {
       padding: 10px 16px 10px 12px;
       background-color: var(--color-panel-bg-med);
       border: 1px solid var(--color-panel-border);
-      border-radius: 8px;
+      border-radius: var(--radius-sm);
       min-height: calc(60 / 16 * 1rem);
     }
 
